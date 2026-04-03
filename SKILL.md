@@ -294,7 +294,6 @@ quality gates that produce better results than answering inline.
 - User asks for a second opinion, codex review → invoke `/codex`
 - User asks for safety mode, careful mode → invoke `/careful` or `/guard`
 - User asks to restrict edits to a directory → invoke `/freeze` or `/unfreeze`
-- User asks to upgrade gstack → invoke `/gstack-upgrade`
 
 **Do NOT answer the user's question directly when a matching skill exists.** The skill
 provides a structured, multi-step workflow that is always better than an ad-hoc answer.
